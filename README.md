@@ -1,3 +1,5 @@
+![MK-GitFlow — project banner](assets/banner.svg)
+
 # MK GitFlow
 
 Learn Git by doing — an interactive branch simulator, tutorials, quizzes, a risk-tagged command reference, and a public-repo analyzer. Local-first, no accounts, no database.
@@ -279,3 +281,8 @@ MIT © 2026 Kazi Musharraf. See [LICENSE](LICENSE).
 ---
 
 Built and maintained by Kazi Musharraf. Open source for everyone.
+
+
+## Preview
+
+![MK-GitFlow live screenshot](assets/screenshots/MK-GitFlow.png)
